@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1f0015_001.yaml, hash: 'sha256:46c9fd24ddcd6b36aad0e60e5b7f67bb1037c0fe8c5a37111774bc4259c5c990'}
+  - {seq: 1, filename: KR1f0015_001.yaml, hash: 'sha256:ecc2cb0280fc541bb0238ce6a222dfef88b27615ef7d07ca958289eb88cb40b7'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1f0015_001.markers.yaml, hash: 'sha256:8fb1e6ebf45e7849e2d473a49c305d94106ff2e30215c40f89718df22e69ce09'}
+  - {seq: 1, role: markers, filename: assets/KR1f0015_001.markers.yaml, hash: 'sha256:129d4fd362258453337914f7bf8587342e8c69275c44a3f41c407cc7de9975c2'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 齊永明諸王孝經講義
   type: section
   level: 1
-hash: sha256:a87f5e362cadc53f22f640c80416a432e89d65e56ecc98755bd61599f959907f
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:d291a246f8b615e398ce5c09541374051b3720339545ba05922c4f9e4d4afd12
