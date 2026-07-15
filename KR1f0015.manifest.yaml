@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1f0015/v1
 canonical_location: https://kanripo.org/bkk/KR1f0015/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 齊永明諸王孝經講義一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1f0015_001.yaml, hash: 'sha256:ecc2cb0280fc541bb0238ce6a222dfef88b27615ef7d07ca958289eb88cb40b7'}
+  - {seq: 1, filename: KR1f0015_001.yaml, hash: 'sha256:6dae24de197b6383ebf99ee924fe6229cfd25acec6a4f17c4d8827c24d5db8a4'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1f0015_001.markers.yaml, hash: 'sha256:129d4fd362258453337914f7bf8587342e8c69275c44a3f41c407cc7de9975c2'}
+  - {seq: 1, role: markers, filename: assets/KR1f0015_001.markers.yaml, hash: 'sha256:9be4b1d96a006868a408781359a531ac4fae137c37f52896e2b8f92babdec167'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 齊永明諸王孝經講義
   type: section
   level: 1
-hash: sha256:d291a246f8b615e398ce5c09541374051b3720339545ba05922c4f9e4d4afd12
+hash: sha256:a0dea213c1ccbd3f7c6a9dd515133c3a708e134bfa0fb253c4d150701aa91bed
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
